@@ -1,1 +1,1 @@
-START_HP = 100
+START_HP = 120
